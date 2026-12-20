@@ -11,7 +11,8 @@
 2. LITERATURE SURVEY 								 
 2.1  Introduction 										 
 2.2  Review on Image Acquisition 							 
-2.3  Review on Pre-Processing 								 
+2.3  Review on Pre-Processing 		
+kskskkxks
 
 2.4  Summary 										
 3. PROPOSED METHOLOGY
